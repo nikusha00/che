@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <title>from nikusha</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial", sans-serif;
+        background: linear-gradient(135deg, #ffe4ec, #ffd6d6);
+        text-align: center;
+        overflow: hidden;
+      }
+
+      h1 {
+        margin-top: 60px;
+        font-size: 48px;
+        color: #b30059;
+      }
+
+      p {
+        font-size: 20px;
+        color: #800040;
+        margin: 20px auto;
+        max-width: 600px;
+      }
+
+      .card {
+        background: white;
+        margin: 40px auto;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        max-width: 500px;
+      }
+
+      button {
+        background: #e10000;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 18px;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background: #e60000;
+      }
+
+      /* გულების ანიმაცია */
+      .heart {
+        position: absolute;
+        color: #cf0000;
+        font-size: 24px;
+        animation: float 6s linear infinite;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(0);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-700px);
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1></h1>
+    <p>🫶🏼🫶🏼</p>
+
+    <div class="card">
+      <h2>💌</h2>
+      <p>მარრ ბოდიში just ti amo mar</p>
+    </div>
+
+    <button onclick="alert('შენც მიშლი ნერვებს soo 🤝🤝  🌹🫶🏼🫶🏼')">
+      click🌹
+    </button>
+
+    <!-- გულები -->
+    <script>
+      function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = 20 + Math.random() * 20 + "px";
+        heart.style.animationDuration = 4 + Math.random() * 4 + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+          heart.remove();
+        }, 6000);
+      }
+
+      setInterval(createHeart, 500);
+    </script>
+  </body>
+</html>
